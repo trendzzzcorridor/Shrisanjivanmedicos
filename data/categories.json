@@ -1,0 +1,16 @@
+[
+  { "name": "Pharmaceutical Tablets", "icon": "tablets" },
+  { "name": "Pharmaceutical Capsules", "icon": "pill" },
+  { "name": "Antibiotic Medicines", "icon": "shield-plus" },
+  { "name": "Anti Cancer Medicines", "icon": "ribbon" },
+  { "name": "Pharmaceutical Injections", "icon": "syringe" },
+  { "name": "Pharmaceutical Eye Drops", "icon": "droplet" },
+  { "name": "Anti Diabetic Medicines", "icon": "activity" },
+  { "name": "Veterinary Medicines", "icon": "paw-print" },
+  { "name": "Pharmaceutical Creams", "icon": "bandage" },
+  { "name": "Weight Loss Medicines", "icon": "weight" },
+  { "name": "Cancer Injections", "icon": "syringe" },
+  { "name": "Eye Care Medicines", "icon": "eye" },
+  { "name": "Anti Cancer Tablets", "icon": "ribbon" },
+  { "name": "Pharmaceutical Syrups", "icon": "flask-conical" }
+]

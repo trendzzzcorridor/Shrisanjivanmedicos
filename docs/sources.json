@@ -1,0 +1,12 @@
+{
+  "MED-001": {
+    "reference": "Client brief sections 14 and 16, example image row and specification card",
+    "confirmed": false,
+    "digest": "e7273cfc2ce08030e02e03b2064264ee0e0ff2ae91b8553513c055e504e529b6"
+  },
+  "MED-002": {
+    "reference": "Client brief section 15E, example product URL only",
+    "confirmed": false,
+    "digest": "c81c2ec0518232eb1801132ab6c61aad61f9e6617644503308092448887224ae"
+  }
+}

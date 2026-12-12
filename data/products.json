@@ -1,0 +1,23 @@
+[
+  {
+    "id": "MED-001",
+    "name": "200mg Rtsunate Tablets",
+    "category": "Pharmaceutical Tablets",
+    "image": "Med1.jpeg",
+    "specs": {
+      "Strength": "200 mg",
+      "Form": "Tablet",
+      "Packaging size": "10 x 10 Tablets",
+      "Composition": "Artesunate",
+      "Shelf life": "24 Months",
+      "Pack type": "Box"
+    }
+  },
+  {
+    "id": "MED-002",
+    "name": "600mg Brufen Tablets",
+    "category": "Pharmaceutical Tablets",
+    "image": "Med2.jpeg",
+    "specs": { "Strength": "600 mg", "Form": "Tablet" }
+  }
+]
